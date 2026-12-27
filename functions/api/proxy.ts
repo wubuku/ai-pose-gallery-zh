@@ -19,6 +19,7 @@ export interface ProxyEnv {
 const DEFAULT_ALLOWED_ORIGINS = [
   'https://dashscope.aliyuncs.com', // 阿里云百炼 / Qwen
   'https://ark.cn-beijing.volces.com', // 火山方舟 / Doubao
+  'https://ark.ap-southeast.bytepluses.com', // BytePlus ModelArk 海外版 / Doubao
   'https://generativelanguage.googleapis.com', // Google Gemini
   'https://api.openai.com', // OpenAI
   'https://api.pixai.art', // PixAI

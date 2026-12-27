@@ -30,7 +30,7 @@ export interface PreparedComfyGeneration {
 }
 
 async function srcToPngDataUrl(src: string): Promise<string> {
-  if (src.startsWith('data:image/')) return src
+  if (/^data:image\/(?:png|jpe?g|webp|bmp|gif);/i.test(src)) return src
   const img = await loadImage(src)
   const maxSide = 1024
   const scale = Math.min(1, maxSide / Math.max(img.width, img.height))

@@ -70,6 +70,7 @@ test('proxy wildcard subdomain rules still apply while a bare * never opens the 
   assert.equal((await call('https://a.example.com', 'https://*.example.com')).status, 200)
   assert.equal((await call('https://a.example.com', ' * , https://*.example.com ')).status, 200)
   assert.equal((await call('https://a.example.com.evil.test', 'https://*.example.com')).status, 403)
+  assert.equal((await call('https://ark.ap-southeast.bytepluses.com/api/v3/images/generations')).status, 200)
   assert.equal((await call('https://a.example.com', '*')).status, 403)
   assert.equal((await call('https://a.example.com')).status, 403)
 })
